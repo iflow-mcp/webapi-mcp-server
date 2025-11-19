@@ -1,5 +1,5 @@
 {
-  "name": "@yinzhouzhi/webapi-mcp-server",
+  "name": "@iflow-mcp/webapi-mcp-server",
   "version": "1.0.3",
   "description": "将传统WebAPI转换为MCP工具的服务器",
   "main": "index.js",

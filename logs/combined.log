@@ -1,0 +1,8 @@
+2025-11-19 16:53:35 [info]: 正在启动WebAPI MCP服务器... | {"service":"mcp-server"}
+2025-11-19 16:53:52 [info]: 正在启动WebAPI MCP服务器... | {"service":"mcp-server"}
+2025-11-19 16:54:01 [info]: 配置信息:
+    配置文件: 未指定
+    API目录: 未指定
+    调试模式: 禁用
+   | {"service":"mcp-server"}
+2025-11-19 16:54:01 [info]: 正在启动WebAPI MCP服务器... | {"service":"mcp-server"}
